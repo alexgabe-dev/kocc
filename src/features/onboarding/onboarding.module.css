@@ -1,0 +1,99 @@
+.frame {
+  min-height: 100dvh;
+  padding: calc(var(--safe-top) + var(--space-5)) var(--space-4)
+    calc(var(--safe-bottom) + var(--space-6));
+  background: var(--color-bg);
+}
+.frame > header,
+.frame > section {
+  display: grid;
+  width: min(100%, 560px);
+  margin: auto;
+}
+.frame > header {
+  gap: var(--space-5);
+}
+.logo {
+  color: var(--color-primary);
+  font-size: var(--text-h2);
+  font-weight: 850;
+  text-decoration: none;
+  letter-spacing: var(--tracking-display);
+}
+.frame > section {
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+h1 {
+  margin: 0;
+  font-size: var(--text-display);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+}
+.frame > section > p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
+.actions,
+.form,
+.choice {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+.choice {
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+.choice h2,
+.choice p {
+  margin: 0;
+}
+.choice p {
+  margin-top: var(--space-2);
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
+  line-height: var(--leading-normal);
+}
+.form {
+  margin-top: var(--space-4);
+}
+.error {
+  min-height: 20px;
+  margin: 0;
+  color: var(--color-danger);
+  font-size: var(--text-small);
+}
+.hint,
+.available {
+  min-height: 18px;
+  margin-top: -8px;
+  font-size: var(--text-caption);
+}
+.hint {
+  color: var(--color-text-secondary);
+}
+.available {
+  color: var(--color-success);
+}
+.avatarPicker {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+.avatarPicker input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.avatarPicker:focus-within {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,102 @@
+.safeArea {
+  min-height: 100dvh;
+  padding: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
+}
+.container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+.compact {
+  max-width: 480px;
+}
+.default {
+  max-width: 720px;
+}
+.wide {
+  max-width: 1080px;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+.inline {
+  display: flex;
+}
+.wrap {
+  flex-wrap: wrap;
+}
+.gapxs {
+  gap: var(--space-1);
+}
+.gapsm {
+  gap: var(--space-2);
+}
+.gapmd {
+  gap: var(--space-4);
+}
+.gaplg {
+  gap: var(--space-6);
+}
+.gapxl {
+  gap: var(--space-8);
+}
+.alignstart {
+  align-items: flex-start;
+}
+.aligncenter {
+  align-items: center;
+}
+.alignend {
+  align-items: flex-end;
+}
+.alignstretch {
+  align-items: stretch;
+}
+.justifystart {
+  justify-content: flex-start;
+}
+.justifycenter {
+  justify-content: center;
+}
+.justifybetween {
+  justify-content: space-between;
+}
+.justifyend {
+  justify-content: flex-end;
+}
+.screen {
+  min-height: 100dvh;
+  padding-block: var(--space-6);
+}
+.section {
+  display: grid;
+  gap: var(--space-4);
+}
+.section header {
+  display: grid;
+  gap: var(--space-1);
+}
+.section h2 {
+  margin: 0;
+  font-size: var(--text-h2);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-heading);
+}
+.section p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
+}
+.glassCard {
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: var(--radius-lg);
+  background: rgb(23 23 25 / 72%);
+  box-shadow: var(--shadow-2);
+  backdrop-filter: blur(16px);
+}
+@media (prefers-color-scheme: light) {
+  .glassCard {
+    background: rgb(255 255 255 / 72%);
+  }
+}

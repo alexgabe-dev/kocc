@@ -1,0 +1,149 @@
+.frame {
+  display: grid;
+  min-height: 100dvh;
+  align-content: center;
+  gap: var(--space-6);
+  padding: calc(var(--safe-top) + var(--space-6)) var(--space-4)
+    calc(var(--safe-bottom) + var(--space-6));
+  background:
+    radial-gradient(circle at 80% 10%, rgb(245 168 0 / 13%), transparent 32%), var(--color-bg);
+}
+.brand {
+  width: min(100%, 440px);
+  margin: auto;
+  color: var(--color-primary);
+  font-size: var(--text-h2);
+  font-weight: 850;
+  letter-spacing: var(--tracking-display);
+}
+.card {
+  display: grid;
+  width: min(100%, 440px);
+  gap: var(--space-4);
+  margin: auto;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-card);
+  box-shadow: var(--shadow-2);
+}
+.card h1 {
+  margin: 0;
+  font-size: var(--text-display);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+}
+.card > p {
+  margin: calc(var(--space-2) * -1) 0 0;
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
+.eyebrow {
+  color: var(--color-primary);
+  font-size: var(--text-caption);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.form {
+  display: grid;
+  gap: var(--space-3);
+}
+.password {
+  position: relative;
+}
+.password .iconButton {
+  position: absolute;
+  right: 2px;
+  bottom: 0;
+}
+.links {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-small);
+}
+.links button,
+.links a,
+.footer a,
+.back {
+  border: 0;
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  text-decoration: none;
+}
+.error,
+.success {
+  min-height: 20px;
+  margin: 0;
+  font-size: var(--text-small);
+  line-height: 1.35;
+}
+.error {
+  color: var(--color-danger);
+}
+.success {
+  color: var(--color-success);
+}
+.footer {
+  margin: var(--space-2) 0 0;
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: var(--text-small);
+}
+.google {
+  display: inline-grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  border-radius: 50%;
+  background: white;
+  color: #4285f4;
+  font-size: 12px;
+  font-weight: 900;
+}
+.confirm {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+.confirm svg {
+  color: var(--color-success);
+}
+.confirm h2,
+.confirm p {
+  margin: 0;
+}
+.confirm p {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
+.back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+.splash {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  background: var(--color-bg);
+  color: var(--color-text);
+  text-align: center;
+}
+.splash strong {
+  display: block;
+  color: var(--color-primary);
+  font-size: 64px;
+  letter-spacing: var(--tracking-display);
+}
+.splash span {
+  display: block;
+  margin-top: var(--space-3);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}

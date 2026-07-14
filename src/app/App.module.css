@@ -1,0 +1,12 @@
+.app {
+  min-height: 100dvh;
+}
+.tabHost {
+  min-height: 100dvh;
+  padding-bottom: 76px;
+}
+.tabPanel {
+  min-height: 100dvh;
+  content-visibility: auto;
+  contain-intrinsic-size: 100dvh;
+}
